@@ -1,0 +1,165 @@
+/* ==============================
+   Reset and Base Styles
+============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+}
+
+/* ==============================
+   Header & Navigation
+============================== */
+header {
+    background: #1e1e2f;
+    color: #fff;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+header nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* ==============================
+   Hero Section
+============================== */
+#hero {
+    background: #4a90e2;
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+#hero p {
+    font-size: 1.2rem;
+}
+
+/* ==============================
+   Sections
+============================== */
+section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 30px;
+    text-align: center;
+    color: #1e1e2f;
+}
+
+/* ==============================
+   About Section
+============================== */
+#about p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* ==============================
+   Projects Section
+============================== */
+.project-card {
+    background: #fff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    color: #4a90e2;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    font-size: 1rem;
+}
+
+/* ==============================
+   Photo Section
+============================== */
+.photo-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 250px;
+    margin: 20px auto;
+}
+
+.photo-card img {
+    max-width: 100%;
+    border-radius: 50%;
+}
+
+/* ==============================
+   Contact Section
+============================== */
+#contact p {
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+    background: #1e1e2f;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav a {
+        margin: 10px;
+    }
+
+    #hero h2 {
+        font-size: 2rem;
+    }
+
+    .project-card {
+        margin: 15px 0;
+    }
+}
